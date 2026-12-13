@@ -1,0 +1,45 @@
+body {
+  background-color: hsl(218, 23%, 16%);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  height: 100vh;
+}
+
+.pablo {
+  width: 400px;
+  border-radius: 10px;
+  background-color: hsl(217, 19%, 24%);
+  text-align: center;
+  padding: 20px;
+}
+
+p {
+  color: white;
+  font-size: 30px;
+}
+
+.p1 {
+  color: hsl(150, 100%, 66%);
+}
+
+.p2 {
+  color: hsl(193, 38%, 86%);
+}
+
+.img1 {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.dice-div {
+  padding: 10px;
+  border-radius: 50%;
+  background-color: hsl(150, 100%, 66%);
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin-bottom: -40px;
+}
